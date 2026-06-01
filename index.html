@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цветочная студия "Flower Studio"</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+   <header class="header">
+    <div class="container header-container">
+        <div class="logo">
+            <a href="#">🌸 Flower Studio</a>
+        </div>
+        <nav class="nav">
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </div>
+</header>
+
+    <main>
+        <section id="home" class="hero">
+    <div class="container hero-container">
+        <div class="hero-content">
+            <h1>Flower Studio</h1>
+            <h2>Цветы, которые дарят настроение</h2>
+            <p>Авторские букеты из свежих цветов с доставкой по городу</p>
+            <a href="#contacts" class="btn btn-primary">Заказать букет</a>
+        </div>
+        <div class="hero-image">
+            <img src="img/studio.jpg" alt="Цветочная студия">
+        </div>
+    </div>
+</section>
+
+        <section class="about">
+            <div class="container">
+                <h2 class="section-title">Почему выбирают нас</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-icon">🌿</div>
+                        <h3>Свежие цветы</h3>
+                        <p>Цветы поступают напрямую из лучших хозяйств</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">✨</div>
+                        <h3>Авторский подход</h3>
+                        <p>Каждый букет создаётся индивидуально</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-icon">🚚</div>
+                        <h3>Быстрая доставка</h3>
+                        <p>Доставляем заказы в день оформления</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">Наши услуги</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">💐</div>
+                        <h3>Составление букетов</h3>
+                        <p>Классические, авторские, монобукеты</p>
+                        <div class="service-price">от 1500 ₽</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎉</div>
+                        <h3>Оформление мероприятий</h3>
+                        <p>Свадьбы, дни рождения, корпоративы</p>
+                        <div class="service-price">договорная</div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📦</div>
+                        <h3>Доставка цветов</h3>
+                        <p>Бесплатно при заказе от 3000 ₽</p>
+                        <div class="service-price">от 300 ₽</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular">
+    <div class="container">
+        <h2 class="section-title">Популярные букеты</h2>
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slider-slide">
+                    <div class="slide-img">
+                        <img src="img/rose-bouquet.jpg" alt="Классический розовый букет" style="width:100%; height:200px; object-fit:cover; border-radius:10px;">
+                    </div>
+                    <h4>Классический розовый</h4>
+                    <p>101 роза в упаковке</p>
+                    <div class="slide-price">5 900 ₽</div>
+                </div>
+                <div class="slider-slide">
+                    <div class="slide-img">
+                        <img src="img/sunflower-bouquet.jpg" alt="Букет с подсолнухами" style="width:100%; height:200px; object-fit:cover; border-radius:10px;">
+                    </div>
+                    <h4>Солнечное настроение</h4>
+                    <p>Подсолнухи + ромашки</p>
+                    <div class="slide-price">3 500 ₽</div>
+                </div>
+                <div class="slider-slide">
+                    <div class="slide-img">
+                        <img src="img/peony-bouquet.jpg" alt="Букет из пионов" style="width:100%; height:200px; object-fit:cover; border-radius:10px;">
+                    </div>
+                    <h4>Весенний восторг</h4>
+                    <p>Пионы + кустовые розы</p>
+                    <div class="slide-price">4 200 ₽</div>
+                </div>
+                <div class="slider-slide">
+                    <div class="slide-img">
+                        <img src="img/lavender-bouquet.jpg" alt="Лавандовый букет" style="width:100%; height:200px; object-fit:cover; border-radius:10px;">
+                    </div>
+                    <h4>Лавандовое поле</h4>
+                    <p>Лаванда + эустома</p>
+                    <div class="slide-price">3 800 ₽</div>
+                </div>
+            </div>
+            <button class="slider-btn prev">❮</button>
+            <button class="slider-btn next">❯</button>
+        </div>
+        <div class="slider-dots"></div>
+    </div>
+</section>
+
+        <section id="portfolio" class="portfolio">
+    <div class="container">
+        <h2 class="section-title">Наши работы</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="img/rose.jpg" alt="Букет из роз" style="width:100%; height:250px; object-fit:cover; border-radius:10px;">
+            </div>
+            <div class="gallery-item">
+                <img src="img/wedding.jpg" alt="Свадебный букет" style="width:100%; height:250px; object-fit:cover; border-radius:10px;">
+            </div>
+            <div class="gallery-item">
+                <img src="img/peony.jpg" alt="Букет из пионов" style="width:100%; height:250px; object-fit:cover; border-radius:10px;">
+            </div>
+            <div class="gallery-item">
+                <img src="img/sunflower.jpg" alt="Букет с подсолнухами" style="width:100%; height:250px; object-fit:cover; border-radius:10px;">
+            </div>
+            <div class="gallery-item">
+                <img src="img/tulip.jpg" alt="Букет из тюльпанов" style="width:100%; height:250px; object-fit:cover; border-radius:10px;">
+            </div>
+            <div class="gallery-item">
+                <img src="img/mixed.jpg" alt="Авторский букет" style="width:100%; height:250px; object-fit:cover; border-radius:10px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+        <div id="modal" class="modal">
+            <span class="modal-close">&times;</span>
+            <div class="modal-content" id="modal-img"></div>
+        </div>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2 class="section-title">Отзывы клиентов</h2>
+                <div class="reviews-slider">
+                    <div class="review-card active">
+                        <div class="review-text">"Очень красивый букет, доставили вовремя. Спасибо!"</div>
+                        <div class="review-author">— Анна</div>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-text">"Заказывала оформление на свадьбу — всё было идеально."</div>
+                        <div class="review-author">— Екатерина</div>
+                        <div class="review-stars">★★★★★</div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-text">"Быстрая доставка, свежие цветы. Буду заказывать ещё."</div>
+                        <div class="review-author">— Михаил</div>
+                        <div class="review-stars">★★★★☆</div>
+                    </div>
+                </div>
+                <div class="reviews-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <h2 class="section-title">Свяжитесь с нами</h2>
+                <div class="contacts-wrapper">
+                    <div class="contacts-info">
+                        <p><strong>📞 Телефон:</strong> +7 (999) 123-45-67</p>
+                        <p><strong>📧 Email:</strong> info@flowerstudio.ru</p>
+                        <p><strong>📍 Адрес:</strong> г. Москва, ул. Цветочная, д. 10</p>
+                        <p><strong>⏰ Режим работы:</strong> 09:00 – 21:00</p>
+                    </div>
+                    <div class="contacts-form">
+                        <form id="feedback-form">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                            <input type="tel" id="phone" placeholder="Ваш телефон" required>
+                            <input type="email" id="email" placeholder="Ваш email" required>
+                            <textarea id="message" rows="3" placeholder="Ваше сообщение"></textarea>
+                            <button type="submit" class="btn btn-primary">Отправить</button>
+                        </form>
+                        <div id="form-message"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Цветочная студия "Flower Studio". Учебный проект.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
